@@ -1,0 +1,243 @@
+country,avg_after_1980,avg_before_1980,warming_delta
+Mongolia,0.34,-0.88,1.22
+Kazakhstan,6.41,5.19,1.22
+Turkmenistan,15.93,14.72,1.21
+Uzbekistan,13.41,12.24,1.17
+Russia,-4.4,-5.49,1.1
+Kyrgyzstan,4.23,3.18,1.06
+Iran,18.57,17.52,1.05
+Afghanistan,14.96,13.92,1.05
+Canada,-4.02,-5.05,1.03
+Tajikistan,4.99,3.97,1.02
+Azerbaijan,12.2,11.24,0.96
+Belarus,6.83,5.87,0.95
+North Korea,7.61,6.72,0.89
+Armenia,9.53,8.64,0.89
+Qatar,27.6,26.73,0.88
+Lithuania,6.87,5.99,0.88
+Latvia,6.31,5.42,0.88
+Kuwait,25.93,25.05,0.88
+Bahrain,26.74,25.86,0.88
+Asia,8.26,7.38,0.88
+United Arab Emirates,28.48,27.62,0.86
+Morocco,18.47,17.61,0.86
+Algeria,23.87,23.01,0.86
+Western Sahara,23.18,22.33,0.85
+Ukraine,8.58,7.73,0.85
+Tunisia,20.85,20.0,0.85
+Estonia,5.8,4.95,0.85
+Poland,8.36,7.53,0.83
+Pakistan,21.37,20.55,0.83
+Liechtenstein,5.52,4.69,0.83
+Andorra,12.05,11.22,0.83
+Mauritania,28.36,27.54,0.82
+Austria,7.07,6.25,0.82
+Switzerland,7.85,7.04,0.81
+Slovenia,10.5,9.69,0.81
+Monaco,9.87,9.07,0.81
+Georgia,9.03,8.22,0.81
+Spain,14.42,13.62,0.8
+Iraq,22.63,21.84,0.8
+Oman,27.58,26.79,0.79
+North America,3.0,2.21,0.79
+Germany,9.01,8.24,0.78
+Czech Republic,8.47,7.7,0.78
+France (Europe),11.23,10.46,0.77
+San Marino,14.64,13.88,0.76
+South Korea,12.59,11.84,0.75
+Luxembourg,10.0,9.25,0.75
+France,13.59,12.84,0.75
+South Georgia And The South Sandwich Isla,1.96,1.21,0.74
+Netherlands (Europe),9.95,9.2,0.74
+Netherlands,10.34,9.59,0.74
+Moldova,9.76,9.02,0.74
+Belgium,10.3,9.57,0.74
+Portugal,15.44,14.71,0.73
+Europe,8.65,7.93,0.73
+Croatia,12.12,11.4,0.73
+Yemen,26.84,26.12,0.72
+Slovakia,8.32,7.6,0.72
+Senegal,28.63,27.92,0.72
+Italy,13.53,12.8,0.72
+Gambia,28.21,27.49,0.72
+Djibouti,29.39,28.67,0.72
+Denmark (Europe),8.66,7.94,0.72
+China,7.37,6.65,0.72
+Saudi Arabia,26.24,25.52,0.71
+Cape Verde,24.83,24.12,0.71
+Virgin Islands,27.03,26.33,0.7
+Svalbard And Jan Mayen,-6.59,-7.28,0.7
+Puerto Rico,26.14,25.44,0.7
+Montserrat,27.07,26.38,0.7
+Hungary,10.49,9.79,0.7
+Guinea Bissau,27.43,26.73,0.7
+Guadeloupe,27.02,26.32,0.7
+British Virgin Islands,27.03,26.33,0.7
+Antigua And Barbuda,27.13,26.43,0.7
+Åland,6.15,5.46,0.69
+United States,9.44,8.75,0.69
+Sint Maarten,27.3,26.61,0.69
+Saint Martin,27.3,26.61,0.69
+Saint Kitts And Nevis,26.54,25.85,0.69
+Saint Barthélemy,27.3,26.61,0.69
+Martinique,26.8,26.11,0.69
+Mali,29.1,28.42,0.69
+Libya,23.05,22.36,0.69
+Finland,2.15,1.46,0.69
+Dominica,26.8,26.11,0.69
+Anguilla,27.3,26.61,0.69
+Sweden,3.24,2.56,0.68
+Saint Lucia,27.33,26.65,0.68
+Palmyra Atoll,27.72,27.05,0.68
+Kingman Reef,27.69,27.02,0.68
+Barbados,27.14,26.46,0.68
+Saint Vincent And The Grenadines,27.47,26.79,0.67
+Reunion,23.89,23.22,0.67
+Mauritius,24.11,23.44,0.67
+Kiribati,27.3,26.63,0.67
+Grenada,27.42,26.75,0.67
+French Guiana,26.4,25.73,0.67
+Trinidad And Tobago,26.79,26.13,0.66
+Dominican Republic,26.24,25.58,0.66
+Zambia,21.85,21.21,0.65
+Uruguay,17.85,17.2,0.65
+Suriname,26.84,26.19,0.65
+Somalia,27.42,26.77,0.65
+Norway,0.92,0.28,0.65
+Namibia,21.12,20.46,0.65
+Madagascar,23.34,22.69,0.65
+Jersey,11.65,11.0,0.65
+Guinea,26.1,25.46,0.65
+Guernsey,11.65,11.0,0.65
+Comoros,26.28,25.63,0.65
+Bosnia And Herzegovina,11.15,10.5,0.65
+Zimbabwe,21.7,21.06,0.64
+Swaziland,19.44,18.8,0.64
+Sierra Leone,26.67,26.03,0.64
+Seychelles,27.3,26.66,0.64
+Romania,9.5,8.86,0.64
+Mozambique,24.15,23.52,0.64
+Mayotte,26.91,26.27,0.64
+Malta,19.23,18.59,0.64
+Malawi,21.98,21.34,0.64
+Guyana,26.59,25.95,0.64
+Federated States Of Micronesia,27.41,26.76,0.64
+Ethiopia,23.55,22.91,0.64
+Ecuador,22.41,21.77,0.64
+Brazil,25.41,24.76,0.64
+Botswana,22.49,21.86,0.64
+Australia,22.19,21.55,0.64
+Africa,24.69,24.05,0.64
+Turks And Caicas Islands,27.32,26.7,0.63
+Tanzania,22.86,22.23,0.63
+Panama,26.92,26.29,0.63
+Oceania,22.02,21.39,0.63
+Niger,28.06,27.43,0.63
+Lesotho,14.32,13.69,0.63
+Japan,12.6,11.97,0.63
+Haiti,26.96,26.33,0.63
+Costa Rica,26.24,25.61,0.63
+Christmas Island,26.41,25.78,0.63
+South Africa,17.86,17.24,0.62
+New Caledonia,23.29,22.67,0.62
+Liberia,26.02,25.4,0.62
+French Polynesia,26.66,26.03,0.62
+Falkland Islands (Islas Malvinas),6.68,6.05,0.62
+Eritrea,27.31,26.69,0.62
+Burundi,20.63,20.02,0.62
+Angola,22.4,21.78,0.62
+Solomon Islands,27.14,26.52,0.61
+Saint Pierre And Miquelon,5.13,4.53,0.61
+Rwanda,19.8,19.19,0.61
+Nicaragua,26.62,26.0,0.61
+"Bonaire, Saint Eustatius And Saba",27.8,27.19,0.61
+Venezuela,25.66,25.06,0.6
+Syria,18.68,18.08,0.6
+Colombia,25.35,24.75,0.6
+Uganda,23.57,22.98,0.59
+Sudan,27.64,27.04,0.59
+South America,22.43,21.84,0.59
+Serbia,10.68,10.09,0.59
+Northern Mariana Islands,27.41,26.82,0.59
+Kenya,24.62,24.02,0.59
+Jordan,20.08,19.49,0.59
+Jamaica,26.74,26.15,0.59
+Honduras,25.35,24.76,0.59
+Guam,27.41,26.82,0.59
+El Salvador,25.55,24.96,0.59
+Côte D'Ivoire,26.58,25.98,0.59
+Curaçao,27.97,27.38,0.59
+Palestina,23.71,23.13,0.58
+Aruba,28.53,27.95,0.58
+Taiwan,22.56,21.98,0.57
+Singapore,27.15,26.58,0.57
+Cuba,26.01,25.44,0.57
+Cayman Islands,27.34,26.77,0.57
+Burkina Faso,28.69,28.12,0.57
+Bahamas,25.73,25.15,0.57
+United Kingdom,9.16,8.6,0.56
+Tonga,23.74,23.18,0.56
+Israel,20.33,19.77,0.56
+Gaza Strip,19.91,19.35,0.56
+Congo (Democratic Republic Of The),24.31,23.75,0.56
+United Kingdom (Europe),9.32,8.77,0.55
+Samoa,26.82,26.28,0.55
+Niue,25.59,25.04,0.55
+Montenegro,10.88,10.33,0.55
+Malaysia,26.42,25.87,0.55
+Lebanon,18.35,17.79,0.55
+Fiji,25.53,24.98,0.55
+Egypt,23.31,22.76,0.55
+Chad,27.66,27.1,0.55
+Bulgaria,11.16,10.61,0.55
+Belize,25.67,25.12,0.55
+Baker Island,25.96,25.41,0.55
+American Samoa,27.11,26.56,0.55
+Philippines,27.0,26.46,0.54
+Peru,20.41,19.88,0.54
+Indonesia,26.24,25.7,0.54
+Ghana,27.28,26.74,0.54
+Denmark,-17.28,-17.81,0.54
+Argentina,15.19,14.66,0.54
+Sri Lanka,27.59,27.06,0.53
+Papua New Guinea,24.9,24.38,0.53
+Palau,27.68,27.15,0.53
+New Zealand,10.89,10.37,0.53
+Isle Of Man,10.01,9.48,0.53
+Guatemala,23.73,23.19,0.53
+Greenland,-17.81,-18.34,0.53
+Benin,27.73,27.2,0.53
+Togo,27.43,26.91,0.52
+Timor Leste,26.41,25.89,0.52
+French Southern And Antarctic Lands,5.23,4.72,0.52
+Chile,9.94,9.42,0.52
+Turkey,12.3,11.78,0.51
+Nigeria,27.27,26.76,0.51
+India,24.51,24.0,0.51
+Paraguay,23.83,23.33,0.5
+Nepal,15.41,14.91,0.5
+Macedonia,11.0,10.5,0.5
+Cyprus,19.43,18.93,0.5
+Albania,13.23,12.74,0.49
+Ireland,10.03,9.55,0.48
+Central African Republic,25.76,25.28,0.48
+Cambodia,27.21,26.75,0.46
+Bolivia,21.39,20.93,0.46
+Sao Tome And Principe,26.28,25.84,0.45
+Heard Island And Mcdonald Islands,2.78,2.33,0.45
+Mexico,21.08,20.64,0.44
+Gabon,24.72,24.29,0.44
+Congo,24.92,24.49,0.44
+Cameroon,24.82,24.39,0.44
+Thailand,26.57,26.13,0.43
+Greece,15.35,14.92,0.43
+Equatorial Guinea,25.39,24.96,0.43
+Bhutan,12.34,11.93,0.41
+Vietnam,24.19,23.79,0.4
+Faroe Islands,7.19,6.78,0.4
+Burma,24.24,23.84,0.4
+Laos,24.11,23.72,0.39
+Bangladesh,25.37,24.98,0.39
+Iceland,2.03,1.67,0.36
+Hong Kong,23.13,22.77,0.36
+Macau,22.88,22.53,0.35
